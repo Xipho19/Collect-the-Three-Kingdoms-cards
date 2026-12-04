@@ -4,7 +4,7 @@
  */
 window.LAMPS_CONFIG = window.LAMPS_CONFIG || {
   gameId: "",
-  workSessionId: "bae7450a-4f0c-4420-aa84-01a82e790368",
+  workSessionId: "677cbf12-2749-4926-a0cb-a929c8a5bcb4",
 };
 if (window.LAMPS_CONFIG.workSessionId == null) {
   window.LAMPS_CONFIG.workSessionId = "";
